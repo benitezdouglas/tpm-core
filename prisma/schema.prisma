@@ -56,8 +56,8 @@ model ArtistGenre {
 
 model Artist {
   id        Int         @default(autoincrement()) @id
-  PersonId  Int?        @unique @map("person_id")
-  GenreId  Int?         @map("genre_id")
+  PersonId  Int        @unique @map("person_id")
+  GenreId   Int?         @map("genre_id")
   ArtistGenreId Int?    @map("artist_genre_id")
   about     String?     @db.Text
   image     String?     @db.VarChar(255)
